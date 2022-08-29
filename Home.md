@@ -8,7 +8,7 @@ List of User Stories
 [Feature List]()
 List of features needed for the minimum viable product, MVP
 
-[Database Schema]()
+[Database Schema](https://github.com/nullgar/tweettah/wiki/Database-Schema)
 Schema of the SQLite database
 
 [Wire Frames]()
