@@ -1,1 +1,15 @@
-Welcome to the tweettah wiki!
+# Welcome to the tweettah wiki!
+
+This project is a exact clone of [Twitter](https://twitter.com/). Tweettah is a working clone (currently in progress) of Twitter that will allow users to sign up, create tweets, post comments, retweet other users tweets, and like follow users.
+
+[User Stories]()
+List of features needed for the minimum viable product, MVP
+
+[Feature List]()
+List of features needed for the minimum viable product, MVP
+
+[Database Schema]()
+Schema of the SQLite database
+
+[Wire Frames]()
+Example of Shape of State (WIP)
