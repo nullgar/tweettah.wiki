@@ -5,7 +5,7 @@ This project is a exact clone of [Twitter](https://twitter.com/). Tweettah is a 
 [User Stories]()
 List of User Stories
 
-[Feature List]()
+[Feature List](https://github.com/nullgar/tweettah/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
 
 [Database Schema](https://github.com/nullgar/tweettah/wiki/Database-Schema)
