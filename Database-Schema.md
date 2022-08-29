@@ -1,4 +1,4 @@
-[DB Schema ]()
+![DB Schema](https://user-images.githubusercontent.com/61948122/187281204-bcdbc33c-c4aa-4dd9-a7bc-c35b54709310.png)
 
 ## Users
 column name | data type | details
@@ -25,8 +25,8 @@ id | int | not null, primary key
 user_id | int | not null
 tweet | varchar(150) | not null
 images_id | int | nullable
-createdAt | timestamp | not null
-updatedAt | timestamp | not null
+created_at | timestamp | not null
+updated_at | timestamp | not null
 
 ## Comment Relationships
 * A tweet belongs to one user
@@ -39,8 +39,8 @@ id | int | not null, primary key
 user_id | int | not null
 tweet_id | int | not null
 comment | varchar(150) | not null
-createdAt | timestamp | not null
-updatedAt | timestamp | not null
+created_at | timestamp | not null
+updated_at | timestamp | not null
 
 
 * user_id references users.id 
@@ -57,8 +57,8 @@ column name | data type | details
 id |int | not null, primary key
 tweet_id | int | not null
 url | varchar(350) | not null
-createdAt | timestamp | not null
-updatedAt | timestamp | not null
+created_at | timestamp | not null
+updated_at | timestamp | not null
 
 * tweet_id references tweet.id
 
@@ -69,7 +69,7 @@ updatedAt | timestamp | not null
 column name | data type | details
 -- | -- | --
 id | int | not null, primary key
-userId |int| not null
+user_id |int| not null
 following_id | int | not null
 
 * userId references users.id
