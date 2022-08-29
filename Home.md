@@ -11,5 +11,5 @@ List of features needed for the minimum viable product, MVP
 [Database Schema](https://github.com/nullgar/tweettah/wiki/Database-Schema)
 Schema of the SQLite database
 
-[Wire Frames]()
-Example wireframes
+[Wire Frames](https://github.com/nullgar/tweettah/wiki/Wire-Frames)
+Example wireframes/Images for Examples
