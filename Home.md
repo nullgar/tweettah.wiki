@@ -12,4 +12,4 @@ List of features needed for the minimum viable product, MVP
 Schema of the SQLite database
 
 [Wire Frames]()
-Example of Shape of State (WIP)
+Example wireframes
