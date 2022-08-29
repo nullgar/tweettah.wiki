@@ -2,7 +2,7 @@
 
 This project is a exact clone of [Twitter](https://twitter.com/). Tweettah is a working clone (currently in progress) of Twitter that will allow users to sign up, create tweets, post comments, retweet other users tweets, and like follow users.
 
-[User Stories]()
+[User Stories](https://github.com/nullgar/tweettah/wiki/User-Stories)
 List of User Stories
 
 [Feature List](https://github.com/nullgar/tweettah/wiki/Feature-List)
