@@ -1,4 +1,7 @@
-![DB Schema](https://user-images.githubusercontent.com/61948122/187281204-bcdbc33c-c4aa-4dd9-a7bc-c35b54709310.png)
+![DB Schema V2](https://user-images.githubusercontent.com/61948122/187349988-80547c7a-b56c-4a62-b18a-1192c41589d4.png)
+
+
+
 
 ## Users
 column name | data type | details
@@ -76,6 +79,8 @@ following_id | int | not null
 * following_id references a user to follow
 
 ## Following Table
-* The following table will have a one to one relationship in each collum
+* The following table will have a one to one relationship in each column
 but will allow for many to many relationships 
 
+
+![DB Schema v1](https://user-images.githubusercontent.com/61948122/187281204-bcdbc33c-c4aa-4dd9-a7bc-c35b54709310.png)
